@@ -1,267 +1,169 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Bassel</title>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bassel Mohammed | Software Engineer</title>
+  <meta name="description" content="Portfolio of Bassel Mohammed, a software engineer working with Java, Spring MVC, MySQL and modern web technologies.">
+  <meta name="theme-color" content="#3C3D37">
+  <link rel="icon" href="images/Logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gamja+Flower&family=Lato:wght@300;400;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
 
+<a class="skip-link" href="#main">Skip to content</a>
 
-<link rel="stylesheet" href="style.css">
+<header class="site-header" id="top">
+  <nav class="nav" aria-label="Main">
+    <a href="#top" class="brand" aria-label="Home"><img src="images/Logo.png" alt="" width="40" height="40"><span>Bassel</span></a>
 
+    <button class="menu-btn" id="menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Gamja+Flower&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
-  </head>
-  <body>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Works</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
-<!-- top nav bar section -->
+  <div class="hero">
+    <p class="eyebrow">&lt;software-engineer /&gt;</p>
+    <p class="pill"><span class="dot"></span>Available for freelance work</p>
+    <h1>Hey, it's <span class="accent">Basil</span></h1>
+    <p class="lead">A passionate software engineer dedicated to crafting innovative and impactful applications. I thrive on turning ideas into reality.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#contact">Contact Me</a>
+      <a class="btn btn-ghost" href="#projects">My Works</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.linkedin.com/in/bassel-mohammed-b3b61a311/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin.png" alt="" width="32" height="32"></a>
+      <a href="https://github.com/Bassel-Mohammed" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/github.png" alt="" width="32" height="32"></a>
+    </div>
+  </div>
+</header>
 
-<section id="top-section">
+<main id="main">
 
-  <section id="navbars">
-
-
-    <div id="top-nav">
-      <img src="images/Logo.png" alt="" id="Logo">
-
-      <ul id="top-ul">
-        <li class="top-nav-li"><a href="#info-content">About Me</a></li>
-        <li class="top-nav-li"><a href="#Projects">Works</a></li>
-        <li class="top-nav-li"> <a href="#contact-me">Contact Me</a></li>
+  <section id="about" class="section reveal">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a software engineer with a Bachelor's degree from Middle East University, built on a British Higher National Diploma in Computing (Software Engineering). I work mainly with Java and the Spring Framework, and I'm also building skills in Node.js and C# / .NET.</p>
+        <p>My expertise spans the full software development life cycle (SDLC), software architecture, and front-end technologies such as HTML, CSS and JavaScript. My graduation project, Career Compass, brought these skills together, and I'm currently learning Angular to grow as a Full-Stack Web Developer.</p>
+        <p>I design robust, scalable solutions tailored to my clients' needs, and I'm open to freelance projects where I can deliver real value.</p>
+      </div>
+      <ul class="facts">
+        <li><span class="fact-label">Education</span>Bachelor's degree, Middle East University</li>
+        <li><span class="fact-label">Also</span>British HND, Computing – Software Engineering</li>
+        <li><span class="fact-label">Core stack</span>Java · Spring MVC · Node.js · C# / .NET</li>
+        <li><span class="fact-label">Learning</span>Angular</li>
       </ul>
+    </div>
+  </section>
+
+  <section id="projects" class="section reveal">
+    <h2 class="section-title">My Works</h2>
+
+    <div class="projects">
+
+      <article class="project no-img">
+        <div class="project-body">
+          <span class="badge">Graduation project · Middle East University</span>
+          <h3>Career Compass</h3>
+          <!-- TODO: replace this paragraph with your own 2–3 sentence description, add the tech stack tags and a repo/demo link -->
+          <p>My Bachelor's graduation project at Middle East University. Details, technologies and screenshots are coming soon.</p>
+          <ul class="tags"><li>Graduation Project</li></ul>
+        </div>
+      </article>
+
+      <article class="project">
+        <img class="project-img" src="images/starcourses.png" alt="Screenshot of the Star Courses home page showing a list of courses" width="1309" height="643" loading="lazy">
+        <div class="project-body">
+          <h3>Star Courses System</h3>
+          <p>A web-based application where users can register as a student to enroll in available courses, or as a teacher to create new ones. The backend follows the MVC approach to provide loose coupling and separate the different concerns of the application.</p>
+          <ul class="tags"><li>Java</li><li>Spring MVC</li><li>JSP</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a class="btn btn-primary btn-sm" href="https://github.com/Bassel-Mohammed/Star-Courses-Project.git" target="_blank" rel="noopener">Source code</a>
+        </div>
+      </article>
+
+      <article class="project">
+        <img class="project-img" src="images/travelAgency.jpg" alt="Screenshot of the Travel Agency website" width="1295" height="627" loading="lazy">
+        <div class="project-body">
+          <h3>Travel Agency</h3>
+          <p>A travel website enhanced with data from external APIs. Users can search for a city and get related images, the current weather and detailed information, giving travelers up-to-date insight into their destination.</p>
+          <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>JSON APIs</li></ul>
+          <!-- TODO: replace with the real repository URL, then remove "disabled" -->
+          <span class="btn btn-primary btn-sm disabled" aria-disabled="true">Source code soon</span>
+        </div>
+      </article>
 
     </div>
+  </section>
 
+  <section id="skills" class="section reveal">
+    <h2 class="section-title">Technical Skills</h2>
 
-
-     <div class="bottom-nav">
-
-       <div id="social-div">
-         <a href="https://www.linkedin.com/in/bassel-mohammed-b3b61a311/"> <img class="linkedin-img" src="images\linkedin.png" alt=""></a>
-        <a href="https://github.com/Bassel-Mohammed"> <img class="github-img" src="images\github.png" alt=""></a>
-       </div>
-
-     </div>
-
-       <img id="menu_btn" src="images\menu.png" onclick="checkimagesrc()" alt="">
-
-
-
-<!-- drop down list items  -->
-
-     <div class="dropDown_menu">
-    <ul class="Drop_lists">
-      <li class="top-drop-li"><a href="#info-content">About Me</a></li>
-      <li class="top-drop-li"><a href="#Projects">Works</a></li>
-      <li class="top-drop-li"> <a href="#contact-me">Contact Me</a></li>
+    <h3 class="skill-group">Backend &amp; APIs</h3>
+    <ul class="skills">
+      <li><img src="images/java.png" alt="" width="64" height="64" loading="lazy"><span>Java</span></li>
+      <li><img src="images/spring.png" alt="" width="64" height="64" loading="lazy"><span>Spring MVC</span></li>
+      <li><img src="images/node-js.png" alt="" width="64" height="64" loading="lazy"><span>Node.js</span></li>
+      <li><span class="mono-tile" aria-hidden="true">C#</span><span>C# / .NET</span></li>
+      <li><span class="mono-tile" aria-hidden="true">API</span><span>REST APIs</span></li>
     </ul>
 
-    <a href="https://www.linkedin.com/in/bassel-mohammed-b3b61a311/"> <img class="linkedin-img" src="images\linkedin.png" alt=""></a>
-   <a href="https://github.com/Bassel-Mohammed"> <img class="github-img" src="images\github.png" alt=""></a>
+    <h3 class="skill-group">Frontend</h3>
+    <ul class="skills">
+      <li><img src="images/html.png" alt="" width="64" height="64" loading="lazy"><span>HTML</span></li>
+      <li><img src="images/css-3.png" alt="" width="64" height="64" loading="lazy"><span>CSS</span></li>
+      <li><img src="images/java-script.png" alt="" width="64" height="64" loading="lazy"><span>JavaScript</span></li>
+      <li><span class="mono-tile" aria-hidden="true">TS</span><span>TypeScript</span></li>
+      <li><span class="mono-tile" aria-hidden="true">RWD</span><span>Responsive Design</span></li>
+    </ul>
+
+    <h3 class="skill-group">Data, Security &amp; Architecture</h3>
+    <ul class="skills">
+      <li><img src="images/mysql.png" alt="" width="64" height="64" loading="lazy"><span>MySQL</span></li>
+      <li><span class="mono-tile" aria-hidden="true">DB</span><span>Database Design</span></li>
+      <li><svg class="skill-svg" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true"><g fill="none" stroke="#86C232" stroke-width="4" stroke-linejoin="round"><path d="M32 8 8 20l24 12 24-12z"/><path d="M8 32l24 12 24-12"/><path d="M8 44l24 12 24-12"/></g></svg><span>Software Architecture</span></li>
+      <li><span class="mono-tile" aria-hidden="true">Key</span><span>Authentication &amp; Security</span></li>
+      <li><span class="mono-tile" aria-hidden="true">Dkr</span><span>Docker</span></li>
+    </ul>
+
+    <h3 class="skill-group">Ways of working</h3>
+    <ul class="chips">
+      <li>Agile / Scrum</li>
+      <li>Requirements Analysis</li>
+      <li>Testing &amp; Debugging</li>
+      <li>Clean Code</li>
+      <li>Client Communication</li>
+      <li>Problem Solving</li>
+      <li class="soon">Angular (learning)</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer id="contact" class="footer">
+  <h2>Let's work together</h2>
+  <p>You can always reach me by email:</p>
+  <a class="email" href="mailto:Basil.Alramoni@gmail.com">Basil.Alramoni@gmail.com</a>
+  <div class="socials">
+    <a href="https://www.linkedin.com/in/bassel-mohammed-b3b61a311/" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="images/linkedin.png" alt="" width="32" height="32"></a>
+    <a href="https://github.com/Bassel-Mohammed" target="_blank" rel="noopener" aria-label="GitHub"><img src="images/github.png" alt="" width="32" height="32"></a>
   </div>
-
-
-</section>
-
-
-
-
-   <div id="top-container">
-
-
-     <div id="discription-box">
-
-
-       <h1>Hey , its <span id="basil">Basil</span></h1>
-       <p>a passionate software engineer dedicated to crafting innovative and impactful software applications. I thrive on turning ideas into reality</p>
-
-       <button type="button" id="contact-btn" name="button"><a id="f" href="#contact-me">Contact Me</a></button>
-       <button type="button" id="works-btn" name="button"><a href="#Projects">My works</a></button>
-
-       </div>
-
-
-       <!-- <img id="code-img" src="images\code.png" alt=""> -->
-
-
-
-   </div>
-
-   </section>
-
-   <section id="skills-section" >
-
-
-<div id="info-div">
-<img id="question-img" src="images\question.png" alt="">
-<div id="info-content">
-  <h2>About Me</h2>
-  <p id="about-me">I am a dedicated and skilled software engineer with a British Higher National Diploma in Computing - Software Engineering. Fluent in Java and experienced with the Spring Framework, I also possess strong knowledge in Servlets, JSP, and MySQL.
-My expertise spans the software development life cycle (SDLC) and front-end technologies such as HTML, CSS, and JavaScript.
-Currently enhancing my skills in Angular to grow as a Full-Stack Web Developer.
-I design robust and scalable solutions tailored to meet clients' needs. I leverage my versatile skill set to create innovative projects that push boundaries and exceed expectations.
-I am passionate about continually enhancing my skills and seeking opportunities to contribute to challenging professional environments.
-
-</p>
-</div>
-
-<img id="question-img2" src="images\question.png" alt="">
-
-</div>
-
-
-<div id="Projects">
-  <h2>My Works</h2>
-
-
-<div class="grid-1">
-
-
-    <div class="project-card">
-      <img class="project-img" src="images\starcourses.png" alt="">
-      <h2>Star courses System</h2>
-      <p class="paragraph">the star courses system is a web based application Allow the user to register as a student to enroll into the available courses or register as a teacher to create new courses. the backend side use the MVC approach to provide loose coupling and separate the different aspects of the application</p>
-      <br>
-      <p class="paragraph"><b>Technologies Used:</b> Java , SpringMvc frame work , JSP ,HTML , CSS , JavaScript.</p>
-      <button type="button" name="button"><a href="https://github.com/Bassel-Mohammed/Star-Courses-Project.git">Source code</a></button>
-    </div>
-
-    <hr>
-
-    <div class="project-card">
-      <img class="project-img" src="images\snakeGame.png" alt="">
-      <h2>Snake Game</h2>
-      <p class="paragraph">The snack game is a simple and interactive application built using Java and the Swing GUI framework. The player controls a snack, which moves around the screen collecting food while avoiding obstacles. The game starts with a basic interface and uses key events for player movement. The goal is to collect as many food items as possible without hitting the walls or the player's own tail. Each food item increases the player's score and the length of the snack, making the game progressively more challenging. The game provides real-time feedback on the score and supports a restart feature when the player loses.</p>
-      <br>
-      <p class="paragraph"><b>Technologies Used:</b> Java , Java Swing</p>
-      <button type="button" name="button"><a href="https://github.com/Bassel-Mohammed/Snack-Game.git">Source code</a></button>
-    </div>
-
-
-<hr>
-
-
-<div class="project-card">
-  <img class="project-img" src="images\calculator.png" alt="">
-  <h2>Desktop Calculator</h2>
-  <p class="paragraph">a basic desktop application created using JavaFX for the graphical user interface. It features a clean and responsive design, providing standard arithmetic operations such as addition, subtraction, multiplication, and division. The user interacts with the calculator through buttons that are mapped to the respective mathematical functions. It includes an efficient handling of input, ensuring correct order of operations and managing edge cases like division by zero. The JavaFX framework enables smooth rendering of the interface, making the calculator easy to use and visually appealing.</p>
-  <br>
-  <p class="paragraph"><b>Technologies Used:</b> Java , JavaFx.</p>
-  <button type="button" name="button"><a href="https://github.com/Bassel-Mohammed/Basic-calculator.git">Source code</a></button>
-</div>
-
-
-
-<hr>
-
-
-<div class="project-card">
-  <img class="project-img" src="images\travelAgency.png" alt="">
-  <h2>Travel Agency</h2>
-  <p class="paragraph">The Travel Agency website was enhanced with new features by integrating data from external APIs. Users can now search for a specific city and receive a collection of related images, the current weather status, and detailed information about the city. These features provide a more interactive and informative user experience, helping travelers explore cities with real-time data. The integration of APIs ensures that the information is up-to-date, adding value to users who are planning their trips or seeking insights into their destination.</p>
-  <br>
-  <p class="paragraph"><b>Technologies Used:</b>HTML , CSS , JavaScript ,  API JSON Data.</p>
-  <button type="button" name="button"><a href="#">Source code</a></button>
-</div>
-
-
-
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-<div id="skills-section" class="bottom-skills-section">
-
-  <h2>My technical skills</h2>
-
-  <div class="parent">
-    <div class="card">
-      <img class="card-img" src="images\java.png" alt="">
-      <h3>Java</h3>
-    </div>
-
-      <div class="card">
-        <img class="card-img" src="images\spring.png" alt="">
-        <h3>SpringMVC</h3>
-        </div>
-
-    <div class="card">
-      <img class="card-img" src="images\java-script.png" alt="">
-      <h3>Java script</h3>
-    </div>
-
-    <div class="card">
-      <img class="card-img" src="images\html.png" alt="">
-      <h3>HTML</h3>
-    </div>
-
-    <div class="card">
-      <img class="card-img" src="images\css-3.png" alt="">
-      <h3>CSS</h3>
-    </div>
-
-      <div class="card">
-        <img class="card-img" src="images\mysql.png" alt="">
-        <h3>MySql</h3>
-      </div>
-
-      <div class="card">
-        <img class="card-img" src="images\database.png" alt="">
-        <h3>DataBases</h3>
-      </div>
-
-      <div class="card">
-        <img class="card-img" src="images\git.png" alt="">
-        <h3>Git</h3>
-      </div>
-
-        <div class="card">
-          <img class="card-img" src="images\maven.png" alt="">
-          <h3>Maven</h3>
-    </div>
-  </div>
-
-</div>
-
-
-
-
-</section>
-
-
-<footer id="contact-me">
-
-  <h2>You can always contact me throgh this email</h2>
-
-  <h3 id="email">Basil.Alramoni@gmail.com</h3>
-
-<br>
-<br>
-<div class="">
-  <a href="https://www.linkedin.com/in/bassel-mohammed-b3b61a311/"> <img class="linkedin-img" src="images\linkedin.png" alt=""></a>
- <a href="https://github.com/Bassel-Mohammed"> <img class="github-img" src="images\github.png" alt=""></a>
-</div>
-
-  <p>Dont hesitate to contact me :)</p>
-
-
+  <p class="small">Don't hesitate to get in touch :)</p>
+  <p class="small copy">&copy; <span id="year">2026</span> Bassel Mohammed</p>
 </footer>
 
+<button class="to-top" id="to-top" aria-label="Back to top">&uarr;</button>
 
-<script src="script.js" charset="utf-8"></script>
-
-
-
-
-
-
-  </body>
+<script src="script.js"></script>
+</body>
 </html>
